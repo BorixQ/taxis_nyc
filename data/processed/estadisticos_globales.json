@@ -1,0 +1,95 @@
+{
+  "total_viajes": 3603387,
+  "viajes_tarjeta": 2242724,
+  "viajes_efectivo": 295407,
+  "velocidad_efectiva_kmh": 18.733,
+  "perfil_referencia": {
+    "distancia_km": {
+      "media": 5.842503070831299,
+      "std": 6.5522236824035645
+    },
+    "duracion_min": {
+      "media": 18.71263313293457,
+      "std": 13.43428897857666
+    },
+    "velocidad_kmh": {
+      "media": 17.245859146118164,
+      "std": 10.176033973693848
+    },
+    "tarifa_usd": {
+      "media": 22.563064575195312,
+      "std": 17.030324935913086
+    },
+    "recargos_usd": {
+      "media": 6.297934532165527,
+      "std": 3.742276430130005
+    },
+    "propina_pct_tarjeta": {
+      "media": 24.575939178466797,
+      "std": 12.048897743225098
+    }
+  },
+  "pca": {
+    "n_zonas_pca": 238,
+    "varianza_explicada_pc1_pct": 51.08,
+    "varianza_explicada_pc2_pct": 23.69,
+    "varianza_total_2d_pct": 74.77,
+    "trustworthiness_k10": 0.923,
+    "kmeans_k_optimo": 3,
+    "kmeans_silhouette": 0.318,
+    "cargas_pca": {
+      "pct_pico_manana": {
+        "pc1": 0.237,
+        "pc2": -0.534
+      },
+      "pct_nocturno": {
+        "pc1": 0.002,
+        "pc2": 0.644
+      },
+      "pct_fin_semana": {
+        "pc1": 0.067,
+        "pc2": 0.503
+      },
+      "distancia_media_km": {
+        "pc1": 0.475,
+        "pc2": 0.06
+      },
+      "duracion_media_min": {
+        "pc1": 0.44,
+        "pc2": -0.014
+      },
+      "velocidad_efectiva_kmh": {
+        "pc1": 0.424,
+        "pc2": 0.123
+      },
+      "tarifa_media_usd": {
+        "pc1": 0.451,
+        "pc2": 0.129
+      },
+      "propina_tarjeta_pct": {
+        "pc1": -0.369,
+        "pc2": 0.11
+      }
+    },
+    "resumen_clusters": {
+      "Corredores diurnos y aeropuertos (larga dist.)": {
+        "n_zonas": 115,
+        "distancia_media_km": 12.88,
+        "velocidad_efectiva_kmh": 28.15,
+        "propina_tarjeta_pct": 7.1
+      },
+      "Actividad nocturna y fin de semana": {
+        "n_zonas": 67,
+        "distancia_media_km": 11.09,
+        "velocidad_efectiva_kmh": 27.04,
+        "propina_tarjeta_pct": 10.76
+      },
+      "Núcleo urbano denso (corto, alta propina)": {
+        "n_zonas": 56,
+        "distancia_media_km": 5.02,
+        "velocidad_efectiva_kmh": 17.08,
+        "propina_tarjeta_pct": 23.22
+      }
+    }
+  }
+}

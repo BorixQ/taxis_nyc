@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+data/raw/
+data/processed/viajes_limpios.parquet
+
+*.log
+*.part
+.DS_Store
+Thumbs.db

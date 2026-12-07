@@ -1,0 +1,66 @@
+{
+  "mes_objetivo": "2026-09",
+  "archivo_origen": "yellow_tripdata_2026-09.parquet",
+  "registros_crudos": 3876044,
+  "pasos_limpieza": [
+    {
+      "paso": "fechas_mes_objetivo",
+      "descripcion": "Recogida estrictamente dentro de 2026-09 y bajada posterior a recogida.",
+      "eliminados": 48224,
+      "restantes": 3827820,
+      "pct_retenido_acumulado": 98.76
+    },
+    {
+      "paso": "zonas_en_mapa",
+      "descripcion": "PULocationID y DOLocationID presentes en el shapefile oficial de NYC (excluye 264/265).",
+      "eliminados": 25519,
+      "restantes": 3802301,
+      "pct_retenido_acumulado": 98.1
+    },
+    {
+      "paso": "duracion_valida",
+      "descripcion": "Duración del viaje entre 1 y 180 minutos.",
+      "eliminados": 35439,
+      "restantes": 3766862,
+      "pct_retenido_acumulado": 97.18
+    },
+    {
+      "paso": "distancia_valida",
+      "descripcion": "Distancia convertida a km entre 0.1 y 150 km.",
+      "eliminados": 141691,
+      "restantes": 3625171,
+      "pct_retenido_acumulado": 93.53
+    },
+    {
+      "paso": "velocidad_valida",
+      "descripcion": "Velocidad media coherente entre 1 y 110 km/h.",
+      "eliminados": 3477,
+      "restantes": 3621694,
+      "pct_retenido_acumulado": 93.44
+    },
+    {
+      "paso": "importes_coherentes",
+      "descripcion": "Tarifa base entre 3 y 500 USD, propina >= 0 y total >= tarifa.",
+      "eliminados": 15010,
+      "restantes": 3606684,
+      "pct_retenido_acumulado": 93.05
+    },
+    {
+      "paso": "propina_pct_valida",
+      "descripcion": "Propina porcentual sobre tarifa base entre 0 % y 100 %.",
+      "eliminados": 3297,
+      "restantes": 3603387,
+      "pct_retenido_acumulado": 92.97
+    }
+  ],
+  "registros_limpios": 3603387,
+  "pct_retenido_total": 92.97,
+  "pasajeros_nulos_imputados_a_1": 1049389,
+  "auditoria_pagos": {
+    "pct_tarjeta": 62.24,
+    "pct_efectivo": 8.2,
+    "pct_otro": 29.56,
+    "propina_pct_media_tarjeta": 24.58,
+    "propina_pct_media_efectivo": 0.0038
+  }
+}
